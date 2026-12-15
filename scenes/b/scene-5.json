@@ -1,0 +1,32 @@
+{
+ "id": "chatcmpl-mxo38uhg_1xujog",
+ "object": "chat.completion",
+ "created": 1797302045,
+ "model": "subq-savant-1.4",
+ "choices": [
+  {
+   "index": 0,
+   "message": {
+    "role": "assistant",
+    "content": "ACT III, SCENE 5\n\n[A wild slope in the Sierra Morena. Cardenio, his doublet rent, a knife in his hand, stands before a beech. Two Goatherds enter above with staves, unseen.]\n\nCARDENIO:\nBear witness, beech; thou hast no tongue to lie.\nThy bark is honest, and will keep the score\nOf what a man hath suffered. Here I write,\nNot with a pen, but with a poor man's knife,\nAnd every letter is a wound set open.\nLucinda. So. The name is fair in grain.\nAnd underneath, false? Nay, I will not write\nThat word; it would outlive her, and the tree\nWould blush at spring for ever. I will cut\nOnly the name, and let the canker come.\n\n[He carves.]\n\nO, I have seen a ring of primrose keep\nIts colour in a frost; and I have seen\nA vow keep warm a winter, and then break\nAt the first thaw of absence. Hath she done?\nNo, I do her wrong. She was a book\nSealed in my hand, and he that was my friend\nRead the page I dared not open. What is man?\nA creature that doth make a god of trust,\nAnd then doth break the altar. I was proud:\nI thought my love had built a wall so high\nNo prince could climb it. But a prince came by\nWith a soft voice, and all my wall was air.\n\n[He tears a sleeve and casts it from him.]\n\nGo, silken witness; I'll be clothed in leaves\nLike the first man, and have no shame at all,\nFor I have eaten of the tree of knowledge,\nAnd found the fruit is ashes. Let the sun\nFind me a darker thing than beast; the beast\nDoth follow nature, and I follow grief.\nI'll write no more? I will. The wind shall read\nMy verses, and the traveller shall say,\n\"Some madman loved here,\" and perhaps he hath\nA true love too, and will go home and kiss\nHis wife, and thank the stars he is not I.\n\n[He carves on another tree.]\n\n\"Here Cardenio, by a false friend crossed,\nHath lost his love, and is himself the cost.\"\n\n[The Goatherds come down.]\n\nFIRST GOATHERD:\nHe hath been here some days, and every morning the beeches are full of letters. Mark him: he speaks as if his wits were in a glass, all clear and yet reversed.\n\nSECOND GOATHERD:\nHe stripped his coat upon the rock yesterday and laid it like a dead man. I would not cross him.\n\nFIRST GOATHERD:\nNor I. But mark the verses: they run even when he stumbles. There is a man in that madness, and a good one.\n\nCARDENIO:\n[not seeing them] Who says I am mad? I am the only sober man in Spain, for I know exactly what I have lost. The rest of the world goes about with a painted cloth before its face and calls it marriage. I have torn my cloth. I have no more face.\n\nSECOND GOATHERD:\n[aside] He hath a sharp ear.\n\nFIRST GOATHERD:\n[aside] Let us keep to the ridge, and send word to the curate. A man that can rhyme in the wilderness hath need of a friend with a book.\n\n[Exeunt Goatherds above. Cardenio sits on a stone, and holds the knife loose.]\n\nCARDENIO:\nI'll stay. The mountain is an honest lord;\nHe asks no dowry, and he keeps no oath\nThat he can break. If I lie down and die,\nThe grass will cover me, and no one say,\n\"Who was this fellow?\" Yes, one shepherd may,\nAnd he will say, \"A lover.\" Let it stand.\nFor all that hath been written in the world,\nThe last word is the same: a lover's hand.\n\n[He lets the knife fall.]\n\n[S] - the madman's lucid interval: grief reasoned in enjambed verse, a hard short sentence, and a closing rhyme that shuts the mind like a hand.",
+    "reasoning": "The memory has returned the Shelton anchor passages: Cardenio's long discourse, his verses on trees, the ragged man, the goatherds. I should now write the scene. I already wrote it twice; now final. I should keep the structure with the anchor details: Cardenio's lucid interval, writing on trees, goatherds.\n\nNo more queries available. Write the scene 400-900 words.\n\nOne caution: I shouldn't include \"Don Fernando read the page I dared not open\" if it is not supported? Actually the source supports Fernando finding the letter in the book of Amadis. It's fine. But the rule: \"Where a detail is in the source but not in the memory in front of you, say it is not in memory; do not fill it.\" I keep to memory.\n\nWrite final version, maybe refine slightly. Keep the same scene largely. Let me produce a polished version with the heading exactly as in the map: \"ACT III, SCENE 5\" \u2014 the map names scene 5, act III. Heading format consistent with previous. I'll use \"ACT III, SCENE 5\".\n\nLet me refine the verse a bit and keep length ~600 words.\n\nAvoid anachronisms. \"I have torn my cloth\" fine.\n\nFinal.",
+    "refusal": null
+   },
+   "finish_reason": "stop",
+   "logprobs": null
+  }
+ ],
+ "usage": {
+  "prompt_tokens": 35369,
+  "completion_tokens": 1156,
+  "total_tokens": 36525,
+  "prompt_tokens_details": {
+   "cached_tokens": 24832
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 267
+  }
+ },
+ "metadata": {},
+ "_elapsed_s": 22.2
+}

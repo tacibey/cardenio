@@ -1,0 +1,587 @@
+[
+ {
+  "work": "king-henry-the-eighth",
+  "act": "I",
+  "scene": 13,
+  "n": 457,
+  "dS": 0.994,
+  "dF": 0.996,
+  "verdict": "S"
+ },
+ {
+  "work": "king-henry-the-eighth",
+  "act": "I",
+  "scene": 2,
+  "n": 2023,
+  "dS": 0.649,
+  "dF": 0.735,
+  "verdict": "S"
+ },
+ {
+  "work": "king-henry-the-eighth",
+  "act": "I",
+  "scene": 3,
+  "n": 1882,
+  "dS": 0.681,
+  "dF": 0.773,
+  "verdict": "S"
+ },
+ {
+  "work": "king-henry-the-eighth",
+  "act": "I",
+  "scene": 4,
+  "n": 619,
+  "dS": 0.959,
+  "dF": 0.89,
+  "verdict": "F"
+ },
+ {
+  "work": "king-henry-the-eighth",
+  "act": "II",
+  "scene": 18,
+  "n": 1109,
+  "dS": 0.703,
+  "dF": 0.677,
+  "verdict": "F"
+ },
+ {
+  "work": "king-henry-the-eighth",
+  "act": "II",
+  "scene": 2,
+  "n": 1565,
+  "dS": 0.61,
+  "dF": 0.619,
+  "verdict": "S"
+ },
+ {
+  "work": "king-henry-the-eighth",
+  "act": "II",
+  "scene": 3,
+  "n": 1357,
+  "dS": 0.773,
+  "dF": 0.779,
+  "verdict": "S"
+ },
+ {
+  "work": "king-henry-the-eighth",
+  "act": "II",
+  "scene": 4,
+  "n": 958,
+  "dS": 0.81,
+  "dF": 0.786,
+  "verdict": "F"
+ },
+ {
+  "work": "king-henry-the-eighth",
+  "act": "III",
+  "scene": 23,
+  "n": 2195,
+  "dS": 0.621,
+  "dF": 0.66,
+  "verdict": "S"
+ },
+ {
+  "work": "king-henry-the-eighth",
+  "act": "III",
+  "scene": 2,
+  "n": 1609,
+  "dS": 0.667,
+  "dF": 0.591,
+  "verdict": "F"
+ },
+ {
+  "work": "king-henry-the-eighth",
+  "act": "IV",
+  "scene": 26,
+  "n": 4071,
+  "dS": 0.509,
+  "dF": 0.53,
+  "verdict": "S"
+ },
+ {
+  "work": "king-henry-the-eighth",
+  "act": "IV",
+  "scene": 2,
+  "n": 1315,
+  "dS": 0.786,
+  "dF": 0.798,
+  "verdict": "S"
+ },
+ {
+  "work": "king-henry-the-eighth",
+  "act": "V",
+  "scene": 29,
+  "n": 1676,
+  "dS": 0.682,
+  "dF": 0.728,
+  "verdict": "S"
+ },
+ {
+  "work": "king-henry-the-eighth",
+  "act": "V",
+  "scene": 2,
+  "n": 1627,
+  "dS": 0.606,
+  "dF": 0.66,
+  "verdict": "S"
+ },
+ {
+  "work": "king-henry-the-eighth",
+  "act": "V",
+  "scene": 3,
+  "n": 2015,
+  "dS": 0.581,
+  "dF": 0.588,
+  "verdict": "S"
+ },
+ {
+  "work": "king-henry-the-eighth",
+  "act": "V",
+  "scene": 4,
+  "n": 861,
+  "dS": 0.756,
+  "dF": 0.739,
+  "verdict": "F"
+ },
+ {
+  "work": "king-henry-the-eighth",
+  "act": "V",
+  "scene": 4,
+  "n": 887,
+  "dS": 0.904,
+  "dF": 0.895,
+  "verdict": "F"
+ },
+ {
+  "work": "pericles-prince-of-tyre",
+  "act": "I",
+  "scene": 1,
+  "n": 292,
+  "dS": 0.947,
+  "dF": 0.941,
+  "verdict": "F"
+ },
+ {
+  "work": "pericles-prince-of-tyre",
+  "act": "I",
+  "scene": 2,
+  "n": 1441,
+  "dS": 0.635,
+  "dF": 0.693,
+  "verdict": "S"
+ },
+ {
+  "work": "pericles-prince-of-tyre",
+  "act": "I",
+  "scene": 3,
+  "n": 1101,
+  "dS": 0.672,
+  "dF": 0.731,
+  "verdict": "S"
+ },
+ {
+  "work": "pericles-prince-of-tyre",
+  "act": "I",
+  "scene": 4,
+  "n": 360,
+  "dS": 1.228,
+  "dF": 1.267,
+  "verdict": "S"
+ },
+ {
+  "work": "pericles-prince-of-tyre",
+  "act": "II",
+  "scene": 22,
+  "n": 909,
+  "dS": 1.095,
+  "dF": 1.136,
+  "verdict": "S"
+ },
+ {
+  "work": "pericles-prince-of-tyre",
+  "act": "II",
+  "scene": 1,
+  "n": 322,
+  "dS": 1.53,
+  "dF": 1.569,
+  "verdict": "S"
+ },
+ {
+  "work": "pericles-prince-of-tyre",
+  "act": "II",
+  "scene": 2,
+  "n": 1461,
+  "dS": 0.594,
+  "dF": 0.604,
+  "verdict": "S"
+ },
+ {
+  "work": "pericles-prince-of-tyre",
+  "act": "II",
+  "scene": 3,
+  "n": 598,
+  "dS": 1.069,
+  "dF": 1.133,
+  "verdict": "S"
+ },
+ {
+  "work": "pericles-prince-of-tyre",
+  "act": "II",
+  "scene": 4,
+  "n": 991,
+  "dS": 0.835,
+  "dF": 0.862,
+  "verdict": "S"
+ },
+ {
+  "work": "pericles-prince-of-tyre",
+  "act": "II",
+  "scene": 5,
+  "n": 503,
+  "dS": 0.915,
+  "dF": 0.916,
+  "verdict": "S"
+ },
+ {
+  "work": "pericles-prince-of-tyre",
+  "act": "III",
+  "scene": 28,
+  "n": 782,
+  "dS": 0.877,
+  "dF": 0.844,
+  "verdict": "F"
+ },
+ {
+  "work": "pericles-prince-of-tyre",
+  "act": "III",
+  "scene": 1,
+  "n": 458,
+  "dS": 1.0,
+  "dF": 1.055,
+  "verdict": "S"
+ },
+ {
+  "work": "pericles-prince-of-tyre",
+  "act": "III",
+  "scene": 2,
+  "n": 672,
+  "dS": 0.731,
+  "dF": 0.73,
+  "verdict": "F"
+ },
+ {
+  "work": "pericles-prince-of-tyre",
+  "act": "III",
+  "scene": 3,
+  "n": 935,
+  "dS": 0.774,
+  "dF": 0.748,
+  "verdict": "F"
+ },
+ {
+  "work": "pericles-prince-of-tyre",
+  "act": "III",
+  "scene": 4,
+  "n": 381,
+  "dS": 1.001,
+  "dF": 1.02,
+  "verdict": "S"
+ },
+ {
+  "work": "pericles-prince-of-tyre",
+  "act": "IV",
+  "scene": 1,
+  "n": 330,
+  "dS": 1.185,
+  "dF": 1.218,
+  "verdict": "S"
+ },
+ {
+  "work": "pericles-prince-of-tyre",
+  "act": "IV",
+  "scene": 2,
+  "n": 869,
+  "dS": 0.851,
+  "dF": 0.822,
+  "verdict": "F"
+ },
+ {
+  "work": "pericles-prince-of-tyre",
+  "act": "IV",
+  "scene": 3,
+  "n": 1214,
+  "dS": 0.699,
+  "dF": 0.673,
+  "verdict": "F"
+ },
+ {
+  "work": "pericles-prince-of-tyre",
+  "act": "IV",
+  "scene": 4,
+  "n": 436,
+  "dS": 0.93,
+  "dF": 0.92,
+  "verdict": "F"
+ },
+ {
+  "work": "pericles-prince-of-tyre",
+  "act": "IV",
+  "scene": 5,
+  "n": 463,
+  "dS": 1.108,
+  "dF": 1.163,
+  "verdict": "S"
+ },
+ {
+  "work": "pericles-prince-of-tyre",
+  "act": "V",
+  "scene": 40,
+  "n": 1634,
+  "dS": 0.643,
+  "dF": 0.593,
+  "verdict": "F"
+ },
+ {
+  "work": "pericles-prince-of-tyre",
+  "act": "V",
+  "scene": 1,
+  "n": 203,
+  "dS": 1.378,
+  "dF": 1.43,
+  "verdict": "S"
+ },
+ {
+  "work": "pericles-prince-of-tyre",
+  "act": "V",
+  "scene": 2,
+  "n": 2261,
+  "dS": 0.559,
+  "dF": 0.593,
+  "verdict": "S"
+ },
+ {
+  "work": "pericles-prince-of-tyre",
+  "act": "I",
+  "scene": 44,
+  "n": 877,
+  "dS": 0.794,
+  "dF": 0.863,
+  "verdict": "S"
+ },
+ {
+  "work": "the-two-noble-kinsmen",
+  "act": "I",
+  "scene": 17,
+  "n": 443,
+  "dS": 0.998,
+  "dF": 1.02,
+  "verdict": "S"
+ },
+ {
+  "work": "the-two-noble-kinsmen",
+  "act": "I",
+  "scene": 2,
+  "n": 2060,
+  "dS": 0.658,
+  "dF": 0.717,
+  "verdict": "S"
+ },
+ {
+  "work": "the-two-noble-kinsmen",
+  "act": "I",
+  "scene": 3,
+  "n": 984,
+  "dS": 0.942,
+  "dF": 1.031,
+  "verdict": "S"
+ },
+ {
+  "work": "the-two-noble-kinsmen",
+  "act": "I",
+  "scene": 4,
+  "n": 830,
+  "dS": 0.878,
+  "dF": 0.879,
+  "verdict": "S"
+ },
+ {
+  "work": "the-two-noble-kinsmen",
+  "act": "I",
+  "scene": 5,
+  "n": 475,
+  "dS": 1.161,
+  "dF": 1.174,
+  "verdict": "S"
+ },
+ {
+  "work": "the-two-noble-kinsmen",
+  "act": "II",
+  "scene": 2,
+  "n": 526,
+  "dS": 1.173,
+  "dF": 1.172,
+  "verdict": "F"
+ },
+ {
+  "work": "the-two-noble-kinsmen",
+  "act": "II",
+  "scene": 3,
+  "n": 2550,
+  "dS": 0.624,
+  "dF": 0.562,
+  "verdict": "F"
+ },
+ {
+  "work": "the-two-noble-kinsmen",
+  "act": "II",
+  "scene": 4,
+  "n": 820,
+  "dS": 0.806,
+  "dF": 0.777,
+  "verdict": "F"
+ },
+ {
+  "work": "the-two-noble-kinsmen",
+  "act": "II",
+  "scene": 5,
+  "n": 295,
+  "dS": 1.324,
+  "dF": 1.295,
+  "verdict": "F"
+ },
+ {
+  "work": "the-two-noble-kinsmen",
+  "act": "II",
+  "scene": 6,
+  "n": 635,
+  "dS": 0.908,
+  "dF": 0.818,
+  "verdict": "F"
+ },
+ {
+  "work": "the-two-noble-kinsmen",
+  "act": "III",
+  "scene": 30,
+  "n": 363,
+  "dS": 1.153,
+  "dF": 1.108,
+  "verdict": "F"
+ },
+ {
+  "work": "the-two-noble-kinsmen",
+  "act": "III",
+  "scene": 2,
+  "n": 1118,
+  "dS": 0.703,
+  "dF": 0.711,
+  "verdict": "S"
+ },
+ {
+  "work": "the-two-noble-kinsmen",
+  "act": "III",
+  "scene": 3,
+  "n": 350,
+  "dS": 1.123,
+  "dF": 1.123,
+  "verdict": "S"
+ },
+ {
+  "work": "the-two-noble-kinsmen",
+  "act": "III",
+  "scene": 4,
+  "n": 564,
+  "dS": 0.989,
+  "dF": 0.912,
+  "verdict": "F"
+ },
+ {
+  "work": "the-two-noble-kinsmen",
+  "act": "III",
+  "scene": 5,
+  "n": 257,
+  "dS": 1.585,
+  "dF": 1.528,
+  "verdict": "F"
+ },
+ {
+  "work": "the-two-noble-kinsmen",
+  "act": "III",
+  "scene": 6,
+  "n": 1380,
+  "dS": 0.778,
+  "dF": 0.755,
+  "verdict": "F"
+ },
+ {
+  "work": "the-two-noble-kinsmen",
+  "act": "IV",
+  "scene": 37,
+  "n": 2907,
+  "dS": 0.613,
+  "dF": 0.528,
+  "verdict": "F"
+ },
+ {
+  "work": "the-two-noble-kinsmen",
+  "act": "IV",
+  "scene": 2,
+  "n": 1481,
+  "dS": 0.642,
+  "dF": 0.587,
+  "verdict": "F"
+ },
+ {
+  "work": "the-two-noble-kinsmen",
+  "act": "IV",
+  "scene": 3,
+  "n": 1423,
+  "dS": 0.733,
+  "dF": 0.722,
+  "verdict": "F"
+ },
+ {
+  "work": "the-two-noble-kinsmen",
+  "act": "V",
+  "scene": 41,
+  "n": 914,
+  "dS": 0.874,
+  "dF": 0.862,
+  "verdict": "F"
+ },
+ {
+  "work": "the-two-noble-kinsmen",
+  "act": "V",
+  "scene": 2,
+  "n": 1642,
+  "dS": 0.624,
+  "dF": 0.713,
+  "verdict": "S"
+ },
+ {
+  "work": "the-two-noble-kinsmen",
+  "act": "V",
+  "scene": 3,
+  "n": 1175,
+  "dS": 0.867,
+  "dF": 0.819,
+  "verdict": "F"
+ },
+ {
+  "work": "the-two-noble-kinsmen",
+  "act": "V",
+  "scene": 4,
+  "n": 1323,
+  "dS": 0.659,
+  "dF": 0.697,
+  "verdict": "S"
+ },
+ {
+  "work": "the-two-noble-kinsmen",
+  "act": "V",
+  "scene": 4,
+  "n": 1443,
+  "dS": 0.607,
+  "dF": 0.625,
+  "verdict": "S"
+ }
+]

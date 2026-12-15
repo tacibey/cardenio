@@ -1,0 +1,32 @@
+{
+ "id": "chatcmpl-mxo34z6j_wj5nj5",
+ "object": "chat.completion",
+ "created": 1797301870,
+ "model": "subq-savant-1.4",
+ "choices": [
+  {
+   "index": 0,
+   "message": {
+    "role": "assistant",
+    "content": "ACT II, SCENE IV.\n\n[Night in the Sierra Morena. CARDENIO enters bareheaded, his doublet torn at the sleeve, a dagger in his belt, a wallet in his hand. Goat-bells at a distance, then silence.]\n\nCARDENIO\nLet not the moon find me a man to-night.\nThe wind hath been at my face until it changed,\nand I have changed with it. What was Cardenio\nis left in a street of quiet stone,\nwhere Lucinda stood, and stood not; where a ring\nwas given, and given again to a hand\nthat was not mine. O, I could name the hour,\nbut naming is a civil thing, a cloak,\nand I am done with cloaks.\n\n[He opens the wallet, takes out papers, and lets them fall.]\n\nThere, go, you white\nremembrances, you letters that have learned\nto lie in a fair hand. The mountain will\nnot read you. It hath no eyes for a vow,\nand that is why I love it. A man may\nbe mad here and be honest. Is this grief?\nIt is a fever that can count its pulses,\nand I can count mine: one for every hour\nLucinda drew her breath as Fernando's,\none for the breath I drew, one for the priest\nwho said amen and made a marriage of\na ruin. There. I have counted, and I am\nno better. Count again.\n\n[He draws the dagger, not to strike, but to cut a strip from his sleeve.]\n\nI will not kill.\nNot yet. The body is a poor companion,\nand I have business with it: it shall go\nas naked as my heart. The heart is first,\nthe clothes are last, and between them stands\na madman with a memory. I will write.\nThere is no ink in the mountain, but the bark\nis white enough, and this sharp gift will serve\nfor pen and for confession.\n\n[He goes to a tree and cuts letters into the bark, speaking as he cuts.]\n\nHere Cardenio,\nson of a house that had a son, was crossed\nby one he called his friend. Here Lucinda,\nfair as the morning and as false as noon,\nwas married. Here the man who loved them both\ndoth leave his name upon a tree, because\nthe tree will keep it better than a woman.\n\n[He steps back, reads, and laughs softly.]\n\nThat is not good. The rhyme is out of joint,\nand joint is all the world. I will try again.\n\n[He cuts a second tree.]\n\nLove is a thief that wears a friend's face,\na wedding is a grave with music in it,\na woman's vow is writ in winter water,\na man's in blood. I have no rhyme\nfor blood but blood. Let it stand so.\n\n[He tears at his doublet, then stops, his hand at his chest.]\n\nStay.\nThere is a lucid interval in me yet,\nand in it I can see a road, a door,\na father's house, a maid who is not Lucinda\nbearing a candle. If I go home now\nI shall be pitied, and pity is a food\nI will not eat. If I go mad here,\nthe mountain keeps me, and no man can say\nCardenio was a beggar of his grief.\n\n[He unfastens the doublet, lets it fall, then the shirt.]\n\nThus I put off\nthe man the world hath made. Let the goatherd\nwho finds these garments hang them on a bough\nand think he hath found a dead man. I am not dead.\nI am not dead, and yet I will not be\nthe man that Lucinda knew. She loved a shape,\nand I will break the shape. What's here? A scar.\nThat was a boy's cut, got upon a gate.\nThat was a man's. O, I have been so many,\nand all of them were lied to.\n\n[He stands half-stripped, the papers scattered, the dagger still in his hand.]\n\nNight, take me.\nI will write one thing more, and it shall stand\nuntil the winter peels it: here was one\nwho would not be less than his injury.\nThen let the moon be witness, and these trees\nmy only thieves. I have no more to lose\nbut reason, and that is a coin I spend\nslowly, and in the dark, where none can see\nthe face I make when I am counting it.\n\n[He turns deeper into the trees. The goat-bells sound nearer.]\n\n[S] - the madman's lucid intervals: Cardenio reasons calmly about pity and the shape Lucinda loved, then closes into rhyme and begins to strip himself.",
+    "reasoning": "rt1.0.Et11DnSd2bg3avqq6SSnr46Rvc1ZZ9kJ1N+LeKoLX87k3h/C1Q1+rmaGYXIZqTeH+Zt+2NuR25ZKLDDwKfIhqcqwymqOS5blYDJIAVhQPVmED02WvrREMeXbCMakcn6pQn93Rsjjn7AVHD2FXXIt6c8HPbLOia1hgzltsJV5JD8U7Cq2PzJSs2cgPoXycKUQZ58LsKXQJI7mUXZOPFi5PXpTpvcd6GyF7jxl6+I5mLFASbA0twdP7Jkk1MXu74H9AKnG6JhuGb177BRh4Lg1boNn2igxC2nQEl2ssRarGl2VXq2jXK1/SZHqqsk8ozUe9YjDNpp2+EZH5mL6zIDgBw2VLX2r1bbRpZQFyq381VJqlXuF5ZUOImCbG4KOjEkFqSGbBiYkCFrpqm4P6CL8ADRKH12DMjzMmH/z4hk51nsDomdAsB/U2ikJ5tn9rAS1IuFcx1ZXwpKnXGJHqpk19S8QoGLh5VR6hjmm88Ql2Pybc9IPZuGT7Eym1VnxlGyXUctg6g0LqnWDmxzY31RUX+y/vDhayt47B197GldCutbr55P6ZLthgTQQwwFNXeC52Z5K0y9C7XvfsrXruTb9YXT1Un6k5UO3vKoftRDhHgu2cL7v9GF+uQVb/zbzAQvLv7pff/8GCLRCNeJIFQ7EsI42zGrenY2QmNJKk/ZquMmFxWoZU8JqIjUEUgYbLtyZbLyUaT3sdtvJ6eQ0mNqk4K2T5/HjC6b0BZAXPx/hj4ljwnkxycywaNnIjtwqXScQId0fuKda5DV0sgMPaZ6VTwYhSNjMq7q2PXG4PNilwWhsrlEhXmGwO4xedNgplWNC/2IZ+ly5CNZQCOPemAZk4D6AOMO+MkuWoIOOWFV95ynBvjCtBDAPoMdU5IhiR8D2FfiNg1Ue8fH47qFNzCzdXj5+SR6nMtrZ51ex+tRE9jFe/P0WOwdXszMqH4VjEZC9zZFlHuYfVUeDZbH/u8JGBphPJibNdjWy6NWfujgGJxPjsp8P4xd8XfMacJSeuUvByPSQ4aDavIMVPQTEbtW3W+wONFCO5la8xIRHNQZYNUV2HKZHZioA8Vz9VnmDSmPStJcp6awInSqJhsOHDhQcdgbvS9O+8C2qpDxAByyJLvMnFzpDUa8EPq5mfYnKIG3z9k3R4AM73w34rHyvYQsRjNTsoqCDoz07uj6N5dcRAoGuN5/nwUo81ebH5JT1+KZvGig0MmZ/GW+iF5lvkh7wvvnRMewbKeSoL1W9ZARJQzjOeH8U1ZrMgle68HjYPl6VGNeDhUHX2iUyxd2znyNPDvol4FdF1/cpFSXsCB+vkQS/6xHSBavx/iNjxhd9y6ofSUE2DtY=",
+    "refusal": null
+   },
+   "finish_reason": "stop",
+   "logprobs": null
+  }
+ ],
+ "usage": {
+  "prompt_tokens": 36527,
+  "completion_tokens": 1231,
+  "total_tokens": 37758,
+  "prompt_tokens_details": {
+   "cached_tokens": 25088
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 233
+  }
+ },
+ "metadata": {},
+ "_elapsed_s": 18.5
+}

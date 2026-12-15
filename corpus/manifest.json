@@ -1,0 +1,517 @@
+{
+  "sources": [
+    {
+      "section": "SHAKESPEARE",
+      "file": "shakespeare/a-lover-s-complaint.txt",
+      "stem": "a-lover-s-complaint",
+      "sha256_16": "269e7a7b17cdd8ba",
+      "chars": 14363,
+      "lines": 383,
+      "est_tokens": 3590
+    },
+    {
+      "section": "SHAKESPEARE",
+      "file": "shakespeare/a-midsummer-night-s-dream.txt",
+      "stem": "a-midsummer-night-s-dream",
+      "sha256_16": "1d279d6a1f453fc4",
+      "chars": 95269,
+      "lines": 3459,
+      "est_tokens": 23817
+    },
+    {
+      "section": "SHAKESPEARE",
+      "file": "shakespeare/all-s-well-that-ends-well.txt",
+      "stem": "all-s-well-that-ends-well",
+      "sha256_16": "e8bf9624173014bd",
+      "chars": 134057,
+      "lines": 4928,
+      "est_tokens": 33514
+    },
+    {
+      "section": "SHAKESPEARE",
+      "file": "shakespeare/as-you-like-it.txt",
+      "stem": "as-you-like-it",
+      "sha256_16": "fc2353fa12e138e7",
+      "chars": 125151,
+      "lines": 4404,
+      "est_tokens": 31287
+    },
+    {
+      "section": "SHAKESPEARE",
+      "file": "shakespeare/cymbeline.txt",
+      "stem": "cymbeline",
+      "sha256_16": "0f94707c6c85baf2",
+      "chars": 160495,
+      "lines": 5839,
+      "est_tokens": 40123
+    },
+    {
+      "section": "SHAKESPEARE",
+      "file": "shakespeare/king-henry-the-eighth.txt",
+      "stem": "king-henry-the-eighth",
+      "sha256_16": "ad04031ba6d0dac3",
+      "chars": 143571,
+      "lines": 5120,
+      "est_tokens": 35892
+    },
+    {
+      "section": "SHAKESPEARE",
+      "file": "shakespeare/king-richard-the-second.txt",
+      "stem": "king-richard-the-second",
+      "sha256_16": "397cbd3d55d47027",
+      "chars": 129709,
+      "lines": 4259,
+      "est_tokens": 32427
+    },
+    {
+      "section": "SHAKESPEARE",
+      "file": "shakespeare/king-richard-the-third.txt",
+      "stem": "king-richard-the-third",
+      "sha256_16": "fbfbcce8ca35c919",
+      "chars": 175889,
+      "lines": 6423,
+      "est_tokens": 43972
+    },
+    {
+      "section": "SHAKESPEARE",
+      "file": "shakespeare/love-s-labour-s-lost.txt",
+      "stem": "love-s-labour-s-lost",
+      "sha256_16": "e136e2f21c418437",
+      "chars": 126942,
+      "lines": 4992,
+      "est_tokens": 31735
+    },
+    {
+      "section": "SHAKESPEARE",
+      "file": "shakespeare/measure-for-measure.txt",
+      "stem": "measure-for-measure",
+      "sha256_16": "4cdc8bef708d3079",
+      "chars": 125913,
+      "lines": 4856,
+      "est_tokens": 31478
+    },
+    {
+      "section": "SHAKESPEARE",
+      "file": "shakespeare/much-ado-about-nothing.txt",
+      "stem": "much-ado-about-nothing",
+      "sha256_16": "f08fc57ed3bbe740",
+      "chars": 122599,
+      "lines": 4589,
+      "est_tokens": 30649
+    },
+    {
+      "section": "SHAKESPEARE",
+      "file": "shakespeare/pericles-prince-of-tyre.txt",
+      "stem": "pericles-prince-of-tyre",
+      "sha256_16": "1f65206ed3b51188",
+      "chars": 110847,
+      "lines": 4157,
+      "est_tokens": 27711
+    },
+    {
+      "section": "SHAKESPEARE",
+      "file": "shakespeare/the-comedy-of-errors.txt",
+      "stem": "the-comedy-of-errors",
+      "sha256_16": "39c1caa3acd536fb",
+      "chars": 88164,
+      "lines": 3187,
+      "est_tokens": 22041
+    },
+    {
+      "section": "SHAKESPEARE",
+      "file": "shakespeare/the-first-part-of-henry-the-sixth.txt",
+      "stem": "the-first-part-of-henry-the-sixth",
+      "sha256_16": "4fecdfe8ad25a0fa",
+      "chars": 130338,
+      "lines": 4583,
+      "est_tokens": 32584
+    },
+    {
+      "section": "SHAKESPEARE",
+      "file": "shakespeare/the-first-part-of-king-henry-the-fourth.txt",
+      "stem": "the-first-part-of-king-henry-the-fourth",
+      "sha256_16": "2d2b0592ee2fc34f",
+      "chars": 141315,
+      "lines": 4771,
+      "est_tokens": 35328
+    },
+    {
+      "section": "SHAKESPEARE",
+      "file": "shakespeare/the-life-and-death-of-king-john.txt",
+      "stem": "the-life-and-death-of-king-john",
+      "sha256_16": "43a733ca1cc7f31a",
+      "chars": 121181,
+      "lines": 4081,
+      "est_tokens": 30295
+    },
+    {
+      "section": "SHAKESPEARE",
+      "file": "shakespeare/the-life-of-king-henry-the-fifth.txt",
+      "stem": "the-life-of-king-henry-the-fifth",
+      "sha256_16": "6b91ab83054ebae2",
+      "chars": 152743,
+      "lines": 4908,
+      "est_tokens": 38185
+    },
+    {
+      "section": "SHAKESPEARE",
+      "file": "shakespeare/the-life-of-timon-of-athens.txt",
+      "stem": "the-life-of-timon-of-athens",
+      "sha256_16": "09d76cc9730f3a0f",
+      "chars": 111324,
+      "lines": 4390,
+      "est_tokens": 27831
+    },
+    {
+      "section": "SHAKESPEARE",
+      "file": "shakespeare/the-merchant-of-venice.txt",
+      "stem": "the-merchant-of-venice",
+      "sha256_16": "90b3744cd2a5cc26",
+      "chars": 120785,
+      "lines": 4145,
+      "est_tokens": 30196
+    },
+    {
+      "section": "SHAKESPEARE",
+      "file": "shakespeare/the-merry-wives-of-windsor.txt",
+      "stem": "the-merry-wives-of-windsor",
+      "sha256_16": "3e64a7ff8d223c9e",
+      "chars": 130133,
+      "lines": 4794,
+      "est_tokens": 32533
+    },
+    {
+      "section": "SHAKESPEARE",
+      "file": "shakespeare/the-passionate-pilgrim.txt",
+      "stem": "the-passionate-pilgrim",
+      "sha256_16": "580ee56837c90821",
+      "chars": 16803,
+      "lines": 581,
+      "est_tokens": 4200
+    },
+    {
+      "section": "SHAKESPEARE",
+      "file": "shakespeare/the-phoenix-and-the-turtle.txt",
+      "stem": "the-phoenix-and-the-turtle",
+      "sha256_16": "19df24f815cba2a1",
+      "chars": 2068,
+      "lines": 94,
+      "est_tokens": 517
+    },
+    {
+      "section": "SHAKESPEARE",
+      "file": "shakespeare/the-rape-of-lucrece.txt",
+      "stem": "the-rape-of-lucrece",
+      "sha256_16": "e82aeffd3f28ad3d",
+      "chars": 85161,
+      "lines": 2187,
+      "est_tokens": 21290
+    },
+    {
+      "section": "SHAKESPEARE",
+      "file": "shakespeare/the-second-part-of-king-henry-the-fourth.txt",
+      "stem": "the-second-part-of-king-henry-the-fourth",
+      "sha256_16": "5e4fb9c4a628ba98",
+      "chars": 153139,
+      "lines": 5168,
+      "est_tokens": 38284
+    },
+    {
+      "section": "SHAKESPEARE",
+      "file": "shakespeare/the-second-part-of-king-henry-the-sixth.txt",
+      "stem": "the-second-part-of-king-henry-the-sixth",
+      "sha256_16": "46685b080fcff99e",
+      "chars": 150118,
+      "lines": 5147,
+      "est_tokens": 37529
+    },
+    {
+      "section": "SHAKESPEARE",
+      "file": "shakespeare/the-taming-of-the-shrew.txt",
+      "stem": "the-taming-of-the-shrew",
+      "sha256_16": "f7f0371ea07877ee",
+      "chars": 123373,
+      "lines": 4837,
+      "est_tokens": 30843
+    },
+    {
+      "section": "SHAKESPEARE",
+      "file": "shakespeare/the-tempest.txt",
+      "stem": "the-tempest",
+      "sha256_16": "d14569a925efd06d",
+      "chars": 98367,
+      "lines": 3808,
+      "est_tokens": 24591
+    },
+    {
+      "section": "SHAKESPEARE",
+      "file": "shakespeare/the-third-part-of-king-henry-the-sixth.txt",
+      "stem": "the-third-part-of-king-henry-the-sixth",
+      "sha256_16": "41e332a0d35c3bbb",
+      "chars": 145664,
+      "lines": 5092,
+      "est_tokens": 36416
+    },
+    {
+      "section": "SHAKESPEARE",
+      "file": "shakespeare/the-tragedy-of-antony-and-cleopatra.txt",
+      "stem": "the-tragedy-of-antony-and-cleopatra",
+      "sha256_16": "35d88f683167c128",
+      "chars": 151757,
+      "lines": 6589,
+      "est_tokens": 37939
+    },
+    {
+      "section": "SHAKESPEARE",
+      "file": "shakespeare/the-tragedy-of-coriolanus.txt",
+      "stem": "the-tragedy-of-coriolanus",
+      "sha256_16": "dcc78c7e69c2fa8d",
+      "chars": 165532,
+      "lines": 6407,
+      "est_tokens": 41383
+    },
+    {
+      "section": "SHAKESPEARE",
+      "file": "shakespeare/the-tragedy-of-hamlet-prince-of-denmark.txt",
+      "stem": "the-tragedy-of-hamlet-prince-of-denmark",
+      "sha256_16": "c2a829f2e19a469c",
+      "chars": 177019,
+      "lines": 6646,
+      "est_tokens": 44254
+    },
+    {
+      "section": "SHAKESPEARE",
+      "file": "shakespeare/the-tragedy-of-julius-caesar.txt",
+      "stem": "the-tragedy-of-julius-caesar",
+      "sha256_16": "5dbdfabc5de446cf",
+      "chars": 116017,
+      "lines": 4612,
+      "est_tokens": 29004
+    },
+    {
+      "section": "SHAKESPEARE",
+      "file": "shakespeare/the-tragedy-of-king-lear.txt",
+      "stem": "the-tragedy-of-king-lear",
+      "sha256_16": "0bf20cda3549ad71",
+      "chars": 154442,
+      "lines": 6062,
+      "est_tokens": 38610
+    },
+    {
+      "section": "SHAKESPEARE",
+      "file": "shakespeare/the-tragedy-of-macbeth.txt",
+      "stem": "the-tragedy-of-macbeth",
+      "sha256_16": "3148014286c5cde9",
+      "chars": 104085,
+      "lines": 4120,
+      "est_tokens": 26021
+    },
+    {
+      "section": "SHAKESPEARE",
+      "file": "shakespeare/the-tragedy-of-othello-the-moor-of-venice.txt",
+      "stem": "the-tragedy-of-othello-the-moor-of-venice",
+      "sha256_16": "eb1c1d66acbb1f3b",
+      "chars": 153648,
+      "lines": 6240,
+      "est_tokens": 38412
+    },
+    {
+      "section": "SHAKESPEARE",
+      "file": "shakespeare/the-tragedy-of-romeo-and-juliet.txt",
+      "stem": "the-tragedy-of-romeo-and-juliet",
+      "sha256_16": "9bf02c000e52e662",
+      "chars": 141844,
+      "lines": 5220,
+      "est_tokens": 35461
+    },
+    {
+      "section": "SHAKESPEARE",
+      "file": "shakespeare/the-tragedy-of-titus-andronicus.txt",
+      "stem": "the-tragedy-of-titus-andronicus",
+      "sha256_16": "a4707c7f378dbd35",
+      "chars": 120274,
+      "lines": 4103,
+      "est_tokens": 30068
+    },
+    {
+      "section": "SHAKESPEARE",
+      "file": "shakespeare/the-two-gentlemen-of-verona.txt",
+      "stem": "the-two-gentlemen-of-verona",
+      "sha256_16": "cef5547fd6d03182",
+      "chars": 101479,
+      "lines": 4216,
+      "est_tokens": 25369
+    },
+    {
+      "section": "SHAKESPEARE",
+      "file": "shakespeare/the-two-noble-kinsmen.txt",
+      "stem": "the-two-noble-kinsmen",
+      "sha256_16": "32928627dffe8859",
+      "chars": 142060,
+      "lines": 5482,
+      "est_tokens": 35515
+    },
+    {
+      "section": "SHAKESPEARE",
+      "file": "shakespeare/the-winter-s-tale.txt",
+      "stem": "the-winter-s-tale",
+      "sha256_16": "9cf0b4cc9d6d0977",
+      "chars": 143690,
+      "lines": 4992,
+      "est_tokens": 35922
+    },
+    {
+      "section": "SHAKESPEARE",
+      "file": "shakespeare/troilus-and-cressida.txt",
+      "stem": "troilus-and-cressida",
+      "sha256_16": "b88387719f310a13",
+      "chars": 156614,
+      "lines": 6151,
+      "est_tokens": 39153
+    },
+    {
+      "section": "SHAKESPEARE",
+      "file": "shakespeare/twelfth-night-or-what-you-will.txt",
+      "stem": "twelfth-night-or-what-you-will",
+      "sha256_16": "71370151d81142c8",
+      "chars": 114646,
+      "lines": 4452,
+      "est_tokens": 28661
+    },
+    {
+      "section": "SHAKESPEARE",
+      "file": "shakespeare/venus-and-adonis.txt",
+      "stem": "venus-and-adonis",
+      "sha256_16": "60e2f8f286023979",
+      "chars": 56019,
+      "lines": 1437,
+      "est_tokens": 14004
+    },
+    {
+      "section": "FLETCHER (Beaumont and Fletcher, Cambridge ed., ed. A. R. Waller)",
+      "file": "fletcher/bf10620.txt",
+      "stem": "bf10620",
+      "sha256_16": "c7fc3783bc51a06b",
+      "chars": 113142,
+      "lines": 2755,
+      "est_tokens": 28285
+    },
+    {
+      "section": "FLETCHER (Beaumont and Fletcher, Cambridge ed., ed. A. R. Waller)",
+      "file": "fletcher/bf12040.txt",
+      "stem": "bf12040",
+      "sha256_16": "3b65c6a07db78d35",
+      "chars": 168611,
+      "lines": 6257,
+      "est_tokens": 42152
+    },
+    {
+      "section": "FLETCHER (Beaumont and Fletcher, Cambridge ed., ed. A. R. Waller)",
+      "file": "fletcher/bf35303.txt",
+      "stem": "bf35303",
+      "sha256_16": "3217062d8409df10",
+      "chars": 618085,
+      "lines": 20866,
+      "est_tokens": 154521
+    },
+    {
+      "section": "FLETCHER (Beaumont and Fletcher, Cambridge ed., ed. A. R. Waller)",
+      "file": "fletcher/bf39249.txt",
+      "stem": "bf39249",
+      "sha256_16": "0120b295322fa4e6",
+      "chars": 158454,
+      "lines": 5286,
+      "est_tokens": 39613
+    },
+    {
+      "section": "FLETCHER (Beaumont and Fletcher, Cambridge ed., ed. A. R. Waller)",
+      "file": "fletcher/bf45780.txt",
+      "stem": "bf45780",
+      "sha256_16": "6c93d9ef34667645",
+      "chars": 646677,
+      "lines": 21348,
+      "est_tokens": 161669
+    },
+    {
+      "section": "FLETCHER (Beaumont and Fletcher, Cambridge ed., ed. A. R. Waller)",
+      "file": "fletcher/bf45781.txt",
+      "stem": "bf45781",
+      "sha256_16": "c8f71c6767b191e7",
+      "chars": 674723,
+      "lines": 22462,
+      "est_tokens": 168680
+    },
+    {
+      "section": "FLETCHER (Beaumont and Fletcher, Cambridge ed., ed. A. R. Waller)",
+      "file": "fletcher/bf47156.txt",
+      "stem": "bf47156",
+      "sha256_16": "c47842fcc87883bd",
+      "chars": 639742,
+      "lines": 21138,
+      "est_tokens": 159935
+    },
+    {
+      "section": "FLETCHER (Beaumont and Fletcher, Cambridge ed., ed. A. R. Waller)",
+      "file": "fletcher/bf47240.txt",
+      "stem": "bf47240",
+      "sha256_16": "d7291b82b7739a76",
+      "chars": 644621,
+      "lines": 20510,
+      "est_tokens": 161155
+    },
+    {
+      "section": "FLETCHER (Beaumont and Fletcher, Cambridge ed., ed. A. R. Waller)",
+      "file": "fletcher/bf50031.txt",
+      "stem": "bf50031",
+      "sha256_16": "831ee75b06ca2035",
+      "chars": 667804,
+      "lines": 22205,
+      "est_tokens": 166951
+    },
+    {
+      "section": "FLETCHER (Beaumont and Fletcher, Cambridge ed., ed. A. R. Waller)",
+      "file": "fletcher/bf50096.txt",
+      "stem": "bf50096",
+      "sha256_16": "03774358827116e2",
+      "chars": 668666,
+      "lines": 20149,
+      "est_tokens": 167166
+    },
+    {
+      "section": "CERVANTES, trans. Thomas Shelton (1612), Don Quixote Part I, Cardenio span",
+      "file": "cervantes_shelton/shelton_dq_vol1.txt",
+      "stem": "shelton_dq_vol1",
+      "sha256_16": "7d1da4467a505abf",
+      "chars": 807152,
+      "lines": 16680,
+      "est_tokens": 201788
+    },
+    {
+      "section": "CERVANTES, trans. Thomas Shelton (1612), Don Quixote Part I, Cardenio span",
+      "file": "cervantes_shelton/shelton_dq_vol2.txt",
+      "stem": "shelton_dq_vol2",
+      "sha256_16": "ae32490870394ced",
+      "chars": 790729,
+      "lines": 16440,
+      "est_tokens": 197682
+    },
+    {
+      "section": "THEOBALD, Double Falshood (1728)",
+      "file": "double_falshood/double_falshood_1728.txt",
+      "stem": "double_falshood_1728",
+      "sha256_16": "744d664f73f4eb4c",
+      "chars": 108564,
+      "lines": 4620,
+      "est_tokens": 27141
+    }
+  ],
+  "total_chars": 12050203,
+  "est_tokens": 3012550,
+  "not_included": [
+    "Arden 2010 edition of Double Falsehood, Gary Taylor's Cardenio, the RSC/Doran text",
+    "(all in copyright; they are the reconstructions this project must not reproduce)",
+    "The Spanish original of Don Quixote I (Ormsby's English translation is also left out:",
+    "Shelton 1612 is the only translation the two playwrights could have read)",
+    "Dickens, The Mystery of Edwin Drood (belongs to an unrelated idea)"
+  ]
+}

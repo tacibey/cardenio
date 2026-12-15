@@ -1,0 +1,32 @@
+{
+ "id": "chatcmpl-mxo3fu9q_l30apy",
+ "object": "chat.completion",
+ "created": 1797302377,
+ "model": "subq-savant-1.4",
+ "choices": [
+  {
+   "index": 0,
+   "message": {
+    "role": "assistant",
+    "content": "7\n\n[A rocky place in the Sierra Morena. Enter DOROTHEA in a princess's habit, her face half-veiled; behind her the CURATE and the BARBER, keeping their distance.]\n\nDOROTHEA.\nStand, ye that follow a poor wanderer,\nAnd let a woman's tongue take counsel with ye.\nI am not that I seem. This tragic weed,\nThis habit, and this borrowed name of princess,\nAre but the outside of a broken heart;\nAnd yet the heart is honest. Will ye hear?\n\nCURATE.\nLady, we will.\n\nBARBER.\nAy, and gladly; for a tale is good sauce when a man hath no meat.\n\nDOROTHEA.\nThen sit ye down, and let the wild wood whistle\nAbout your ears; it shall not interrupt me.\nMy father is a man of honest grain,\nRich in the world's regard, and rich in me\nOnly too much: I was his only daughter,\nAnd he did love me from the cradle up.\nThere came a guest to us \u2014 Fernando, men\nCall him, a young man with a morning face\nAnd a whole kingdom in his promises.\nHe spake of marriage, and I believed him;\nHe swore, and I believed him; then grew sad,\nAnd I believed the sadness. O, what fool is love,\nThat takes the counter for the coin, and hugs\nThe very grief that undoes it! He is gone,\nAnd with him gone my honour and my name,\nAnd all the quiet that a daughter owes\nHer father's house. Therefore I put on this;\nFor what is woman when her name is gone?\nAnd I have followed him through ways I dare not name,\nThrough fear, through hunger, and through worse than both,\nThe fear of being found. I ask no more\nThan this: set me before him once, and let me speak\nThe words that he hath made me ashamed to know.\n\nCURATE.\nThis is no princess, barber.\n\nBARBER.\nNo; and yet she hath a tongue would make a princess of a dairy-maid. But what shall we do with her?\n\nCURATE.\nWe are two honest men, and she is a woman wronged. We will carry her to the inn.\n\nBARBER.\nTo the inn! And say what there? \"Sir, here is a distressed lady, and a long one; pray mend your manners\"?\n\nCURATE.\nWe will say a lady of her quality lodges near, and that the Duke's court must hear her. Fernando, if he be there, shall answer it. And if reasons will not move him, I will challenge him in the field for the wrong he hath done her, forgetting wholly mine own injuries, whose revenge I leave to Heaven, that I may right hers on earth.\n\nDOROTHEA.\nO, will ye do it? Will ye stand for me,\nThat have no standing of mine own but tears?\nI will go with ye. I will tell ye all:\nHe was to wed another, one Lucinda,\nAnd at that feast I think my soul went out.\nIf ye have wives, or daughters, or but mothers\nThat were women once, do this for me,\nAnd Heaven will pay the score, for I am bankrupt.\n\nBARBER.\nCome, mistress, take mine arm; 'tis a thin arm, but honest.\n\nDOROTHEA.\nI thank ye both. Yet I pray ye, sirs,\nLet no man see this face till I choose;\nFor when a woman hath been thus undone,\nHer face is all the weapon she hath left.\n\nCURATE.\nIt shall be so. To the inn.\n\nBARBER.\nTo the inn, then; for a long tale and a long way are ill fellows, and the sun will not wait for 'em.\n\n[Exeunt.]\n\n[F] \u2014 Dorothea's confession runs long past its argument in run-on verse that falls on feminine endings (\"wanderer,\" \"daughter,\" \"promises,\" \"Lucinda\"), with \"ye\" in her mouth and the barber's clapped-out prose to answer it.",
+    "reasoning": "rt1.0.j1WL/SSjS5LDjZaye3oJYCrxhz+K+bhShUyH1EepOqkGO/w6RfiazQZN8hXsO1ImTRNiZk0O804CT7/6gudgiw/pJ4Wup/11Y4LDzy/eQt7Ef+rjDdtlRWAwlKmv3I//si89kposWFLNv9o1h6xcXOfKMrOhHMXWxQhVLZj0RvQQUSqEvmKuYvsBYPnhcFleYMS23dyQvNdlkbMKQsbID+WC4e43yBXRsT7/FDr37C7Y/RQAU7jByvWc12rZpAojctcDvMwLZklnNMuL3pmFiI78oawU4ltxSDzCovLbulYYZUrfTHBVuD7kMHNLzQBYDNcc5O+igjylQtlLZBLlONIMTIXI3jECbkpixjht/3//vZHLlYiJzCyCj2/KHBlK21boIl1+h32p+uYxYUuhtRNhmx1uCnYvpnBymt/HVk1FwzAwRueRk1tvNg1cNTWrakpkwEMb5ttmfIWASYkbMh85gGO11OKdonfBAffnZUvipl14jBxxZHzPV015s/0Zc9lUn43UV9ff+dzxajC5TTcqWpuN+FTt0hZqxLkEWOgOKq/K1WLEkHrL89+krDNmlLzE7GQjKv6voOoOwXfypoUvs/0T5kMN",
+    "refusal": null
+   },
+   "finish_reason": "stop",
+   "logprobs": null
+  }
+ ],
+ "usage": {
+  "prompt_tokens": 35795,
+  "completion_tokens": 966,
+  "total_tokens": 36761,
+  "prompt_tokens_details": {
+   "cached_tokens": 24448
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 113
+  }
+ },
+ "metadata": {},
+ "_elapsed_s": 17.8
+}

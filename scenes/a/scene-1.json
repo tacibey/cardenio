@@ -1,0 +1,32 @@
+{
+ "id": "chatcmpl-mxnf8rm4_i3u7jd",
+ "object": "chat.completion",
+ "created": 1797261719,
+ "model": "subq-savant-1.4",
+ "choices": [
+  {
+   "index": 0,
+   "message": {
+    "role": "assistant",
+    "content": "ACT I, SCENE 1.\n\n[The garden of Lucinda's father's house at Seville. Enter CARDENIO and LUCINDA, with a lute in her hand; after them, at a distance, FERNANDO.]\n\nCARDENIO. \nLady, the day grows manly, and the birds\nHave put their matins by; yet here I stand\nStill in my midnight, still in you belighted,\nAnd could so stand till all the stars were dust\nWere but one word of mine not dangerous.\n\nLUCINDA. \nYou know the house hath ears as all graves have,\nAnd my old father, like an old grave, opens\nAt every voice that knocks. Speak low, and true.\n\nCARDENIO. \nSo low, the very whisper of my heart\nWould be too loud for it. Lucinda, hear:\nI love you in a manner no man dares,\nFor other men love hope, and I love you.\nIf Heaven take back the beauty it hath lent,\nAnd leave the garment sear'd and colourless,\nI should be still your servant, still the same,\nAnd call mend'd want my fortune.\n\nLUCINDA. \nCardenio,\nYou make me boastful. Give me but the lute,\nAnd I will answer you in that best tongue\nWherein maids may be bold, and yet be silent.\n\n[She plays and sings.]\n\nSong: *The turtle to her mate doth moan,\nAnd I to thee, and I alone;\nWhat she doth find, I fear to find,\nA voice return'd, and nothing kind.*\n\nCARDENIO. \nThis is a sorrow will not keep her bed;\nShe walks abroad in music. Lady, why\nSigh you the name of turtle? Is not mine\nAs true a note, though cracked with long desiring?\n\nLUCINDA. \nSee, yonder walks your friend.\n\nCARDENIO. \n'Tis Fernando:\nHe comes from Court, and brings, I know, the news\nThat my poor suit is granted. Noble friend,\nWhat says the father?\n\n[FERNANDO comes forward.]\n\nFERNANDO. \nThis, Cardenio: that\nYour lands lie not in question; that your blood\nSpeaks for you; that he loves you; and that yet\nHe will be wooed by you, and not for you;\nAnd for the rest, the Lady hath a tongue,\nIf she can tell it. I'll deliver this\nUnto her hand, and stand apart.\n\n[He gives a letter to LUCINDA.]\n\nCARDENIO. \nSo let it:\nFor I have vow'd my fortune to her truth,\nAnd Truth is never bashful. Read it, sweet:\nIt is my soul in prose.\n\nLUCINDA [reading]. \n*Madam, the man that writes seeks not to hide his poverty of honour under the speech of others. What I can urge is this: that my life is bound in yours; that I will wait your father's leisure, and your will, until the one forget to be old, or the other learn to be unkind. If this be too much, I pray you read no further. Solely yours,*\n\n*CARDENIO.*\n\n[She folds the letter, and puts it in her bosom.]\n\nFERNANDO [apart]. \nA woman's bosom is a dangerous chest\nFor such a jewel: it is folded there\nSo near her heart, the warmth will melt the wax,\nAnd all his letters will be kisses shortly.\nAnd I am sent to bear 'em! What was I,\nA post? a porter to another's love?\nHave I no blood, no youth, no eyes of mine?\nShe gave me but one look, and that one look\nMade all his fair speech ashes. I'll be gone\nAnd woo her for myself. [Aloud.] My lord, I go\nTo bring the answer.\n\nCARDENIO. \nSay my heart waits on it.\n\n[Exit FERNANDO.]\n\nLUCINDA. \nHe look'd upon me strangely as he went.\n\nCARDENIO. \nHe is my friend, and loves me; that is all.\nBut tell me, Lady, do you read me kind?\n\nLUCINDA. \nI read you in the margin of the page,\nAnd there I find a blush that is not mine,\nAnd yet is yours. Cardenio, I am yours;\nAnd if my father's age be slow, why, love\nHath wheels to spare.\n\nCARDENIO. \nThen let the old man keep\nHis leisure, I will keep my vow; and if\nFortune would have me go to seek the fame\nThat waits on men, I'll go: the soldier learns\nTo wear his mistress better in his mind\nWhen he is far from her.\n\nLUCINDA. \nGo not too far.\n\nCARDENIO. \nAs far as honour goes, and back again.\nOne kiss, the seal upon so fair a bond.\n\nLUCINDA. \nTake it, and keep it as an hostage. Hark!\nMy father calls. Away, away, good knight;\nThe truest lover is the readiest subject.\n\n[Exeunt severally. The letter remains in Lucinda's bosom, and Fernando, re-entering, marks where it lies.]\n\n[S] - the crossed pair and the letter read aloud, the vow exchanged in verse: the late style's own device, as in the Cardenio chapters of Shelton.",
+    "reasoning": "rt1.0.HtX8B1MJG1xWdjtr01qfqscVtv/qb6fQQaWGGE9wBEVmBORmF8Qk+KaFEBsnnQOn4MsJycsjmNuEIu6TRmr40scCYbiwQV5bkypNSH2OmfBwdNc2ZVnRree7fxKjxvzx3fvGjto20TITci4ohwQC4PK1vlXcBmUqG2/guS/3xd2umMJJQlH7CKHcyLu5MWQpiGMILENPGT9xcogkDVZOkgH7ZjGsZ/h+jjP/AxevRjo6iDYhYOxo4ylkPEb4W1SZ3pjKzRh7rT4LmqXSie9EoqKuinqMC5lCxcSoxSHZ4wUekvUcqRgfRBTnlJjIO0Mj06JSHnM3ldNyN3s/x2P7cU9KhSPjmAU/RR5IRRW7uFXdZA0eY7XK56bNBJAxpfE3D24DBlO9rBVzaMnxQKtgM8QSwLHwQHdDsNudYDhcr6cPZ421J6o6tvk1nzuQc7QDsYJJMnBOMdph4Ui5hSocu2qSa/u5DnV0qz6wxcI4xzYP+BZgUimaxn3n6iZppykKmSbpXZvJfpCiDu4YCTEcHabzKr5KUsYrIpwxy+LFKphfDS3jw6Ug7w5hVyvF5LygXswaP4qVGMIcyI6PPc/AG6B3Yb2cpTcHi0DRZUx44JDHkRr5m/SpbaA2k0Y35Fb0VGo0OY9BBN95tV4KgMfpGFaMD3macUa0N9ZlMh7pw+ynvhom1BbFcN3a06XhyxTwVwnET+Erc2oJ5T+rvudyXPGvWDmxbmp30hStVF7c+OY8MoRuAwz5gBKJxHMNMTehZSJHwAjJjveAfVzU7wsdFEJJ4W1omj15CHyE32XbNAhdVpgnAxXYN7BE0I7cdHAz1Kj0EuPxVRpwE3bUQVk4h22w51e8f6ech/HW7lDPk/f72HGqjJUPrl7nLxYRYA6uDvbN05EgXKkfKUm/h42I3iO87aN/TeHDRZK3Tc+V4H5FURT4leO3w543+fTKPYieWpUTHrea2mrmNBIj6KK6EKeh5uDTrWoCnmpyM6SnEkZOCKqXpWMesr9qVrah+KocwOrDr9vBhkXqEXPONXj5gl3fmy+L7Z+lG48WyFsuGJg2gGUYVMJxHOj6Q4nXfNxK8lerwhkeYRLD/IDu4qQSLN6gqBSrunl3leG4XLP7YWt2jD90wcmxi9bHTsmqZJaPbg91CGOlu4RUW6ILrMwaS8QgEUTzCe2kHtv3MhZPrN5o5oz4gbszYC4CO8BXL9THbBFdAew0yr2Nh2w+yUy5cLwWMMo4edCC58/Apqi/oxf5Fj5GLlYAFH6q8Fm4WeVqTbWQptwXazNxACf83scwo7EnoauazN6cw6hMcvwB3X5xIwtYW7wSZAkKxwF4HBttd+AE4Q/qDCAvLx+ooA2kT8nAkVZ6RJsv3bku3IxC6MHMUjHNdhRe7jLdKQxLh8eENkFkLmYz6RTq6HcuKmv/E3CrV+cjr8ygR1/K6GTPqhV6sntfIeMfFvOOBGWdmnRn5J9DKEZuGr9DYuGJg5r51QT4UbAasq8VhzAjOwRSqSQAX8whPpH5G+/5e1VmWdalKr2n/tSm1FFLJuix+WL5SkGhxzodleJ106Gr4Ve3G0FcxBtcl36yZka9pul3g3M6cBcdr1qxqOhRxTJ6ikh5yioM04pDEQoi9gmazBWPFzOrHdBQefddQ0iBJk5USKNELVnsQ4kLYBKaEaRlFDWCvk9Cb3Vgi41+Adku5ro=",
+    "refusal": null
+   },
+   "finish_reason": "stop",
+   "logprobs": null
+  }
+ ],
+ "usage": {
+  "prompt_tokens": 3326005,
+  "completion_tokens": 1518,
+  "total_tokens": 3327523,
+  "prompt_tokens_details": {
+   "cached_tokens": 3324672
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 357
+  }
+ },
+ "metadata": {},
+ "_elapsed_s": 53.3
+}

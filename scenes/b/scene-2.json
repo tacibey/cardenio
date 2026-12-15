@@ -1,0 +1,32 @@
+{
+ "id": "chatcmpl-mxo2xb7l_oocofa",
+ "object": "chat.completion",
+ "created": 1797301507,
+ "model": "subq-savant-1.4",
+ "choices": [
+  {
+   "index": 0,
+   "message": {
+    "role": "assistant",
+    "content": "ACT I, SCENE 2.\n\n[Dorothea alone before her father's house, a riding-cloak over her gown, her hair bound up under a kerchief. The Maid comes out at the gate with a pail in her hand.]\n\nDOROTHEA.\nStand still, thou house of Clenardo; stand, and hold\nthy peace. I have not yet the heart to knock,\nand yet I am come home, and have no home\nin it.\n\nMAID. Sweet mistress! O, and is it ye?\nAnd in that cloaking? And your hair all done\nlike a boy's? Lord, ye'll make the neighbours talk,\nand them that talk already longer-tongued\nthan Sundays. Your father's within, and he\nhath walked the hall since candle-time, and every\nturn he makes he names ye.\n\nDOROTHEA. Is he well?\n\nMAID. As well as a rich man can be\nthat fears for his one daughter, and she gone\nin the night with none knows whom - saving the gossip,\nand the gossip knows more than should be known.\n\nDOROTHEA. Be short. Hast heard of Don Fernando?\n\nMAID. Ay.\nHe is gone, two nights gone, and all his men\nwith him, and to a wedding.\n\nDOROTHEA. To a wedding!\n\nMAID. So they say i' the town. To a fair young lady\nof a great house hard by: Lucinda is her name.\nThey say the day is set, and the bells spoke for.\nAnd for your fine words of yester-week,\nthe market laughs at 'em.\n\nDOROTHEA.\nLaugh. Why, let 'em.\nGo in, go in, and shut the door softly,\nand tell my father nothing of the boy\nthat stands before his gate. I will be gone\nbefore he comes to it. Go, I say,\nand look not back on me.\n\n[Exit Maid.]\n\nO noble thief!\nO thou that art the pride of all thy father's\ngrandeeship, and the ruin of my own -\nwhat was I that thou lovedst? A vassal's child,\na farmer's daughter, sunburnt, and these hands\nare the hands that kept thy books and weighed thy corn.\nThou art a duke's son. And thou camest in\nat midnight to my chamber with thy oath,\nand took'st an image from my wall for witness,\nand made it speak for thee, and I believed it.\nI was a fool - no, no, I was a maid,\nand that is a different thing, and thou knewest it,\nand knewest what a maid is. If I was base,\nso much the more shall Heaven avenge the base;\nfor the great are slow, and Heaven is not.\n\nI will not weep at this gate. I have put on\nthis habit of a man, and I will wear it\ntill I have seen thee stand beside thy bride,\nand seen her face, and known if she be fairer\nor only richer. That is a vain errand,\nand I know it; but I will go with my father's\nswain that loves me truly, and I will not be\na tale in the town. If I must be lost,\nI will be lost on the road, and not in the street,\na-weeping at a door.\n\n[She turns to go, and stops.]\n\nAnd yet, good house,\nif I return not, keep my chamber swept;\nthere was a girl in it once that was not\nunhappy, and she wore no cloak of mine.\n\n[F] - the long woman's debate, the feminine endings falling like a shrug, and the maid's clapped-out prose.",
+    "reasoning": "rt1.0.KiZQyV7Sg+ttlrzjXjntAMXzg9xfh8PJPjjXXie3XC7ldQO3k8pxUHUPMcxUP3EwGGL0bZJZ4+TEJwUAzVZdbt5ual6zcfFgBFdVKQZpcem60RXmoHRQZRoo1EPzkPtwlPR2yM5RLyDUOI1YstcWAwzh9O8Nigwqk7yZUmTHzP7d3fpbHIPSuOTrWbYs7oGDChqcO1O5kCSGR0DZl2QtBcTNShgQwQZqTO4aOCdup7UEHaelYxc4Kqzq+HZdvuK4ZqbhlZlUGWOOb3VA/7nrss3YKuk62HWQuNiLR54QyMNwrkJ4MFGSy8sxYF1MNbEpb6R17+0gWsQNpptdjhAuRutc7gHRMkGXNy+ewMbcCl6W7PbLnjtFrcE7Am5+G6l01CsJKlStB3+KAadY8HsloWWPJ3CXu12nUccEj/wu8m1rJr3CjLWnCWOFzEqoYSBv007kvgHETicKR/sd5R2hRKndtSeCCBNtJWtdIbrZKJtq0imieB2Dg2tLgI1Cz9tehXCF/DCU4CCPyLmg27dyjGqzXeGtPC3MhuF7Uu/nOPWJlNzG9Vwb9JxhQo2sziIwRyrumc/iNSlxrsAIo3Wi7F0aKO8wPw9j4frnZqe6ruq4ESOKDR9f/K8lN0fYw5rxzLMHeuMJcZRihoTCj6zxjK/W53m7QhYrzM+4H1cHQokiVgJr3zXMdj3tAimvPPg/2vm9izAeoNCRYulIpnkn7RiKzZx3Gu3EaoBawta2LljhiS8zRoztVr2ulR99EXCR0A1wnjJweN/2PvQAE9bdrWcnrW2lT0mjJRP6CzFc8pspD3cCFo7I5SVXVmvVBkTkJBIGc0H5lHCKY6zLvWYP0EHjLNWiujsUd+MagShDj/jKLeXG40Mw7Ci9o0XKwYLNZ9Bn2/1kdNtuGmE//QzX9VbxcqAfFuT89ldmtlQ5abEkN9Dmwrby3awbh75GEYzWiCfWpQvagkYr/Ncmfhm0fGJDN8HCE4XQNJLeRdtSpB9rwWDAv2vsKsoUQMip9gFM0hJuqe6xTTdIAevdnNyjPco062MGZMLj+bpYQc3X1x4RDmwT+1XaTzlDQAvVC05jzfUZb+Pcb2qIDFStnTqohfW5OKNU5BKcIfSMzEJLPiuQRR/5PZgZa6D77vBdIUOzIFvsdf6dRSlKEAfqsdP2I97UFbNm0fDuSGcxpitXIIV7PKXg2kC76MJzfIZzhSTthJo59rzA22emBZS7CSJhD3lhJYs1/JbMZFaXMiOsKbDQReRG7PNV/WhV2dao8jbF77zhqtQAtuE8Q76M51zan7kkIvOWzQKtQ+dtImK9wW5VRtGMid2xO4MffMG/emXftV5xDyv1nZDc3uo0zFbNQOTUVuIWqBWNK4i4m3S4SNN8vYajCcfhNK4abBYUJsGKSOrMVkL4UAPCj4FR+mkFBzJZ/I/ZiAJsIf5mLjOHF89suhltsuNqui/5NG1hFsS9sqdGZ3hTFT7+DC96fOGe7TtOG0S0XNOTNgW22OqIcFXxvO9lJ1IMrPXLIfHwj3VckSvMT6j8smNlenffKQImvnMlH/WEz5r2FfvfvxKWhAI8xMAIfhJ43yptZ74ritC9TDGaHVa7j5h8sJAwB0Sb9SnzcVcsBdZNc19A32VuGM2xTqV8hqLLrbNAH2B6Owqtjn6zUx9ccyGwzOe09yl8P+EC0+xeVq+8l2kvOvQDQaIH/IosDmLM/UuHIPLBLXtRXuyv2URsDoLkaQzyLu/AbPaZJE7yuZCRWd/CxOt96sZ4jITfaWD/+ejCf391+cYclMdO7RQf14fqC2pP/+ooAxJ8etAnZtVg8XTjOIUuJ2FApFsajGolA2t9GqKAzAV8mVuw7FNAzi1CyPnLyZhKIkSC/xHNB/NSF9DudEG1YZ45VflgxzHFL0GPeUqts2KDT7M6YTozrBgn7msrUmMrYGyjZVmQbq2G/b1a3rBgKXc6EZQsVSzjL5vn1OmEf8EPjKdQS4KNC6eAjwXB20w/wnZ3PPe8it+kgqTq+sv4KqpxAGRLH/z1jJ8Ydm1KNGQAbo8pcvr0eTAHsRxa+dX5w9g/ctFN87xpo8vmiYqsqK6BHWuJZnB1ZKGFRPxToG3k0cOTVAi7dnuA52ObpQ42K8tYfcvjTMkn4CMAayesV1Zz5ih+h0Ek7ovq2Is2LnyKIcJZ+dLG0po72gGi/o1PkuqFuwMGqv5OGvv7z3WP2MvJedPhq8sCnBeYEkyxcPj5ku2q+bvjILc8f1hj964/nzLAnXI6NTJDaNgAjszJA+GsurZ+4ey+uPDcM0zmDwCpXDc2Xvzmirq0uWcpnYX3ppPIV1tzubfjMQG9oYk5Hnbd12vgXVH2cpu4CgmZE1mXGzYxzEmvDg2vOJAcFMhdT4dvIC3Ty33CtKgz3HKz6QdS9sxdlUDZ6fl/i3CgXSK9JQYNzqYy68beR8p4CcXlvS9+TEEaFtLLiRlwFgJzDdBeCl8J09wvFqM3qWu3S1iEgoSlY2IL+6dGyrAMmRRLP/Rb97Qj66Z32cCvo3Offhb64EAxZGdZVuiG5ZKpooQVZBNZFsjxZP04Nr1tEZA5TwNNn7XfLZt5827ctaGpT/xz7j4KzNfkPQWj0EWKXxdwV+Qk1ooM5inhrgLkJ5UAVALWgLaoi7ltl3ty3NM3UuHyXjgflQJqz00DwDzr3NQDc6fwSSWMhv6ZxLsrLb6Nx/pyTO43gEREo8ck9r1OgquHwy9zQc2npZgcQ5BaLl6mhlAgXYN1jVIcK5RAnsSEaadQ4odP8ReTA23BMp3E+ToYyAEJUFEWjrbzBNhnNi6wE6NrFfZx6k5pmlbmUSALlBs4t8X++vJhE0cmw5CfaA6PSApEwHV6mPRVWzsajgBr9wUXLh4+0xnPWKYy45u5AF3CkEmd3M/HkVVFO5QbeTuMwwOVOYx8pZhTu8UFjH3QaVCHn6BIsOmmW2UU5gCzLC2cr+x5somD8Kd4YGN6CZ2FzW6In04Upyq60u3i368NCDo0a4zKKoI0o0uTSdS/F5HhL6jj/++wx19kB3eEaQlLUvkFTvRmrIduVbvZWFKyCw==",
+    "refusal": null
+   },
+   "finish_reason": "stop",
+   "logprobs": null
+  }
+ ],
+ "usage": {
+  "prompt_tokens": 52066,
+  "completion_tokens": 1341,
+  "total_tokens": 53407,
+  "prompt_tokens_details": {
+   "cached_tokens": 40832
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 555
+  }
+ },
+ "metadata": {},
+ "_elapsed_s": 24.1
+}

@@ -1,0 +1,41 @@
+{
+ "arm": "a",
+ "task": "tasks/_probe.md",
+ "model": "subq-savant-1.4",
+ "effort": "low",
+ "temperature": 1,
+ "top_p": 1,
+ "response": {
+  "id": "chatcmpl-mxn8gqox_3p4u5s",
+  "object": "chat.completion",
+  "created": 1797250361,
+  "model": "subq-savant-1.4",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "ready",
+     "reasoning": null,
+     "refusal": null
+    },
+    "finish_reason": "stop",
+    "logprobs": null
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 3324640,
+   "completion_tokens": 3,
+   "total_tokens": 3324643,
+   "prompt_tokens_details": {
+    "cached_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0
+   }
+  },
+  "metadata": {},
+  "_elapsed_s": 123.8
+ },
+ "log": []
+}

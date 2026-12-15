@@ -1,0 +1,32 @@
+{
+ "id": "chatcmpl-mxo2t0ng_qhnvgp",
+ "object": "chat.completion",
+ "created": 1797301315,
+ "model": "subq-savant-1.4",
+ "choices": [
+  {
+   "index": 0,
+   "message": {
+    "role": "assistant",
+    "content": "Scene 1\n\n[Enter CARDENIO and LUCINDA in a garden, FERNANDO attending with a letter in his hand.]\n\nCARDENIO:\nThe sun hath business nowhere but with you,\nAnd yet it shines on all. I would not have\nMy love so general; let it be thine,\nAnd thine alone, as the closed letter thou bearest.\n\nLUCINDA:\nA letter I gave to one that reads it ill,\nOr reads it too well. Give it me again.\n\nFERNANDO:\nI have but looked upon the outside, lady.\n\nLUCINDA:\nThere is no outside to it; it is love,\nWhich hath no name upon the seal. Sir, you\nWere trusted, and I pray you be honest. Give it\nTo Cardenio; he may keep what I\nHave written, for the writing's his.\n\nCARDENIO:\nThen let me read my own.\n[He takes the letter.]\nHath she writ\nA whole heart on a page? It is too short,\nAnd yet too long for one so slow to answer.\n\nLUCINDA:\nThen answer it in silence, for silence is\nAn answer when it comes from one that means it.\n\nFERNANDO:\n[aside]\nI have read it. O, I am the carrier\nOf mine own disgrace!\n[Aloud.] The letter, sir.\n\nCARDENIO:\n[reads]\n\"Lucinda to Cardenio. I discover daily in thee worths that oblige and enforce me to hold thee dear; and therefore, if thou desirest to have me discharge this debt, without serving a writ on my honour, thou mayst easily do it. I have a father that knows thee, and loves me likewise well, who, without forcing my will, will accomplish that which justly thou oughtest to have, if it be so that thou esteemest me as much as thou sayst, and I do believe.\"\n[He folds it.]\nThe writ is served, the debt is paid;\nI take the writing and the writer. Thou art mine.\n\nLUCINDA:\nI am the debt, and thou the debtor, sir.\nIf I have given more than I should give,\nThen give me back the fault.\n\nCARDENIO:\nIn kisses, then.\n[Exit CARDENIO.]\n\nFERNANDO:\n[alone]\nHe is gone\nTo take a blessing I can never reach.\nShe had a father that would have it so!\nSo speaks the letter, and so speaks the world:\nThe man beloved is not the man that bears\nThe letter. I have borne it twice - once to\nHer eyes, and once into my soul.\nWhat am I?\nA servant with a torch, that lights another\nUnto his wedding bed, and stands without,\nAnd freezes. I will speak; I am a gentleman,\nAnd have a right - no right, but a liking, and\nA will that hath not yet been taught its place.\nShe bade me be honest. Honest is cold.\nI will go to her father; he is mine,\nOr will be, if I make him.\n\n[Enter LUCINDA.]\n\nLUCINDA:\nSir, you stay,\nAnd Cardenio is gone. What have you there?\n\nFERNANDO:\nA letter, lady, that I have read too far.\nI shall return it.\n\nLUCINDA:\nDo, and with it, sir,\nReturn that look which is not yours to wear.\n[Exit.]\n\nFERNANDO:\nI cannot; it is fixed in me like a nail.\nThen let it be a nail, and let it hold\nTill I have torn the picture from the wall,\nAnd hung myself in its place. She is fair,\nAnd I am near, and he is far; and love\nIs not a vow, but a possession. Go:\nI'll to her father, and I'll plead a suit\nThat is not mine, and yet shall be. If not,\nI'll be the ruin that I am, and know\nI have been the friend of Cardenio.\n[Exit.]\n\n[S] - the late style's enjambed soliloquy and the hard turn from vow to rivalry: Fernando reads Lucinda's letter (Shelton's own words) and is changed from bearer to rival.",
+    "reasoning": "rt1.0.f8EJfCx8ZErMu2eMKkaot8VWRn/7Ebq+D5oTrAVkb7VJaBkMmow5O+Q2u3DhJzDnXoMXehtpinBhreJhYTb+s8RCY2XeSXIKoyfF7mowJXRxLnEsIeOq5DFSCPCj4xbNZzWa2bBlUWT3qObEmjXzf+mxp2t7QjvbM5wWkz7UgwR9tNlSF5YWQWN0GXCSznmLOxzvmOGQWxkZZiKq5Vrd5u4iuNS0MgDDlf4xCtoEdxBtlOrlQVaV9NAjzr/s",
+    "refusal": null
+   },
+   "finish_reason": "stop",
+   "logprobs": null
+  }
+ ],
+ "usage": {
+  "prompt_tokens": 36220,
+  "completion_tokens": 942,
+  "total_tokens": 37162,
+  "prompt_tokens_details": {
+   "cached_tokens": 24832
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 43
+  }
+ },
+ "metadata": {},
+ "_elapsed_s": 15.1
+}

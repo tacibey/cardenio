@@ -1,0 +1,9 @@
+[
+ {"caption": "Function-word space: Shakespeare's solo scenes (blue), the Fletcher canon (red), the co-written plays (diamonds), Double Falshood (triangles), and the three reconstructions (stars). Arm A lands nearest the authors."},
+ {"value": "3,324,640", "label": "tokens in one request"},
+ {"value": "10 + 10 + 10", "label": "scenes written by A / B / C"},
+ {"value": "0.98", "label": "mean Delta to the nearer author, arm A"},
+ {"value": "1.11", "label": "same measure, arm B (retrieval)"},
+ {"value": "1.09", "label": "same measure, arm C (persona only)"},
+ {"value": "0%", "label": "near-copy in A (B: 2.5%)"}
+]

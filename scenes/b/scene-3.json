@@ -1,0 +1,32 @@
+{
+ "id": "chatcmpl-mxo31mer_a1hbju",
+ "object": "chat.completion",
+ "created": 1797301708,
+ "model": "subq-savant-1.4",
+ "choices": [
+  {
+   "index": 0,
+   "message": {
+    "role": "assistant",
+    "content": "SCENE 3. ACT II.\n\n[A hall dressed for a wedding. Above, a curtained gallery, where CARDENIO stands unseen. Below: LUCINDA in bridal white, with a poniard hidden in her gown; her FATHER; FERNANDO in rich apparel; a SINGER; servants; six masked dancers. The figured dance crosses the floor, and parts.]\n\nFATHER:\nThe tables and the tapers are in place;\nThe house is swept against the bridegroom\u2019s coming.\nDaughter, turn gay, and let them see your face.\n\nFERNANDO:\nThe church is in the house, and I am he\nThat brought it hither. Lady, give your hand.\n\nLUCINDA:\nMy hand.\n[Aside.] And in my bosom lies a thing\nThat hath one word to say, and will not say it.\n[Aloud.] I am here, my lord.\n\nFERNANDO:\nAnd all these eyes are here.\nSinger, your face; the marriage-song, begin.\n\nSINGER:\n[Sings.]\nGreen willow, green willow,\nThe bride is not the tree;\nShe is a branch of sorrow\nGrafted on a strange roof-tree.\nThe bird in the bough\nHath no care where it cling,\nBut the bound bough knows now\nWhat the root is taking.\nGreen willow, green willow.\n\n[The masked dancers cross between gallery and bride.]\n\nCARDENIO:\n[Above.] Out of my sight, you masking, and yet stay;\nI would not lose one turning of her hand.\nPatience, a little patience; I have been\nToo liberal of it, and it is not spent.\n\nFATHER:\nThe priest attends. Why stand you, daughter? Go.\n\nLUCINDA:\n[Prose.] I would go, sir, but I have a long journey and a short shoe. I am dressed by other hands than mine, and given to a man by other will than mine; and if I go smiling to the altar, there will be two of us in the church and but one in the vow. I bear this lord no hate: he is noble, and hath done me no injury but that he asked. So I am a middle thing: chosen, and not choosing; bound, and not consenting. Ask me to weep, and I will weep; but do not ask me to smile upon a feast that is my burying.\n\nFATHER:\nModesty, daughter, is a tongue that stays\nWithin the door. Take her within, my lord.\n\nFERNANDO:\nCome, lady.\n\nLUCINDA:\nHold me: the room runs round,\nAnd all the faces are one water.\n\n[She swoons. A poniard slips from her sleeve, and a folded paper. FERNANDO catches her, then takes up the paper.]\n\nFERNANDO:\nLight there! The bride hath brought a second dowry,\nA knife and a paper. Hear it, all. I read.\n[Reads.] \u201cI, Lucinda, am not free. I have promised faith to Cardenio, and set my hand hereto in the dark, with the night for witness, and one more that shall be named when I am dead. If I cannot hinder this with words, I carry about me that which can.\u201d\n[Prose.] So; the witness is a knife, then. Am I to marry a sheath? Ho, is there any here that can read, and dare not lie?\n\nCARDENIO:\n[Coming from behind the curtain.] I am the witness, and I am no knife.\nSir, you have given away a thing not yours;\nThat is the mad part, and it is not mine.\n\nFERNANDO:\nStand off. The church hath said.\n\nCARDENIO:\nThe church hath not said all. The paper speaks.\n\nLUCINDA:\n[Weakly.] I thought the floor would hold me. Put me down;\nI am the worse for hanging in this air.\n\nFERNANDO:\nGuards, wait upon the bride.\n\nCARDENIO:\nWait well on her:\nShe is the better half of a poor madman,\nAnd of no little house.\n\n[The dancers close in; the SINGER sings the willow burden softly again.]\n\n[S+F] \u2014 the wedding\u2019s spectacle, song and figured dance are Fletcher\u2019s field; the swoon\u2019s short hard sentence, the hidden poniard and dropped paper, and the madman\u2019s lucid interval are Shakespeare\u2019s.",
+    "reasoning": "The task is to write the scene again (final round). I already wrote it twice. Now I should produce the scene, 400-900 words, with heading, stage direction, and the hand label. I need to ensure it's within word count. I can refine it once more, perhaps improve quality with the Shelton anchor details: the poniard hidden, the letter in her bosom (the scroll found in Lucinda's bosom), Lucinda speaking to Cardenio before.\n\nLet me write a final polished version. Count words roughly. Aim ~600 words.\n\nI should be careful: no preface. Begin with heading \"SCENE 3. ACT II.\" as in map format? The map says \"Open with the heading exactly as in the map\". The map's scene column: \"3\". Act: II. I'll use \"SCENE 3. ACT II.\" consistent with my earlier outputs. Fine.\n\nWrite blank verse for gentlefolk, prose for the letter and pleading.\n\nLet me craft ~650 words.",
+    "refusal": null
+   },
+   "finish_reason": "stop",
+   "logprobs": null
+  }
+ ],
+ "usage": {
+  "prompt_tokens": 36433,
+  "completion_tokens": 1147,
+  "total_tokens": 37580,
+  "prompt_tokens_details": {
+   "cached_tokens": 24960
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 210
+  }
+ },
+ "metadata": {},
+ "_elapsed_s": 22.1
+}

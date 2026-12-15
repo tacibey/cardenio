@@ -1,0 +1,74 @@
+[
+ {
+  "plan": "plans/a-plan.md",
+  "scenes": 10,
+  "acts": {
+   "I": 2,
+   "II": 2,
+   "III": 2,
+   "IV": 2,
+   "V": 2
+  },
+  "acts_complete": true,
+  "hands": {
+   "S": 5,
+   "F": 4,
+   "S+F": 1
+  },
+  "hand_share_F": 0.4,
+  "shelton_anchors": 21,
+  "distinct_anchors": 4,
+  "anchor_repeats": 17,
+  "df_claims": 10,
+  "df_unmarked_as_report": 0,
+  "words": 1059
+ },
+ {
+  "plan": "plans/b-plan-low.md",
+  "scenes": 13,
+  "acts": {
+   "I": 4,
+   "II": 3,
+   "III": 2,
+   "IV": 2,
+   "V": 2
+  },
+  "acts_complete": true,
+  "hands": {
+   "F": 5,
+   "S": 5,
+   "S+F": 3
+  },
+  "hand_share_F": 0.38,
+  "shelton_anchors": 22,
+  "distinct_anchors": 7,
+  "anchor_repeats": 15,
+  "df_claims": 13,
+  "df_unmarked_as_report": 0,
+  "words": 1237
+ },
+ {
+  "plan": "plans/c-plan-low.md",
+  "scenes": 12,
+  "acts": {
+   "I": 3,
+   "II": 3,
+   "III": 3,
+   "IV": 2,
+   "V": 1
+  },
+  "acts_complete": true,
+  "hands": {
+   "S": 3,
+   "F": 4,
+   "S+F": 5
+  },
+  "hand_share_F": 0.33,
+  "shelton_anchors": 13,
+  "distinct_anchors": 1,
+  "anchor_repeats": 12,
+  "df_claims": 12,
+  "df_unmarked_as_report": 0,
+  "words": 918
+ }
+]
