@@ -3,3 +3,4 @@ logs/
 __pycache__/
 *.pyc
 results/ngram-index-*.json.gz
+deploy/.wrangler/
