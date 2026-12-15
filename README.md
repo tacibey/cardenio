@@ -20,7 +20,7 @@ authors - and does it do so for a reason a reader can see?
 
 ## The corpus
 
-One request, ~3.0M tokens: Shakespeare's works; the Beaumont and Fletcher canon
+One request, 3,324,640 tokens (measured): Shakespeare's works; the Beaumont and Fletcher canon
 (Cambridge edition, ed. A. R. Waller); Shelton's 1612 *Don Quixote* (the Cardenio
 span); Theobald's *Double Falshood* (1728). Built deterministically
 (`harness/build_corpus.py`), every source hashed, every 100th line marked with its
@@ -34,6 +34,21 @@ in a single request (cached prefix, so later requests reuse it); in arm B it is 
 same model reading search results over the same corpus; every request and every
 answer is logged under `runs/`. The experiment runs through `harness/run_arm.py`
 against the SubQ API (`api.subq.ai`).
+
+## What came out of it
+
+| | A: memory in mind | B: memory by search | C: persona only |
+|---|---:|---:|---:|
+| Mean Delta to the nearer author (scenes, equal length) | **0.98** | 1.11 | 1.09 |
+| Near-copy share | **0%** | 2.5% | 0% |
+
+The arm holding the whole corpus wrote closest to the two authors, and it never
+lifted a phrase; retrieval's only edge was copying. The hand labels are **not**
+confirmed scene by scene - the S/F gap inside a generated scene is noise - and
+`REPORT.md` says so plainly.
+
+The play: `scenes/cardenio-A.md` (ten scenes, 7,700 words).
+The site: https://cardenio.mindtxt.workers.dev (`deploy/`).
 
 ## The test
 
