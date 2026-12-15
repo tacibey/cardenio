@@ -102,6 +102,12 @@ first 500 words before measuring, so length cannot explain the result.
   produces - the model quotes what the search handed it.
 - **B ≈ C.** Retrieval bought no measurable style over a persona prompt; its only
   edge was copying.
+- **The revision round moved the metric the other way.** The room revised its own ten scenes
+  (brief: cut filler archaism, let the verse run on). Read as literature it is better - the
+  broken phrases are gone, the lines enjamb. Measured, it went from 0.981 to **1.014**: still
+  nearer than B (1.114) and C (1.085), but worse than its own draft. The literary judgement
+  and the metric disagree, and both are reported. The final play is the revised one
+  (`scenes/cardenio-A.md`), the draft is kept (`scenes/cardenio-A-draft.md`).
 - The hand labels are **not** confirmed at scene level: the S/F gap inside a
   generated scene is about 0.02 Delta, which is noise. The room's labels are its
   judgement, and the test is not sharp enough to settle them per scene. Said
@@ -111,7 +117,9 @@ first 500 words before measuring, so length cannot explain the result.
 
 `scenes/cardenio-A.md` - ten scenes, 5 acts, **7,700 words**, written by arm A,
 scene by scene, each with the whole corpus in context. Map: `plans/final-map.md`.
-Site: `deploy/public/index.html`.
+Site: `deploy/public/index.html`, live at https://cardenio.mindtxt.workers.dev, with the
+blind test at `/blind.html` (one real Shakespeare scene, one A scene, one C scene, shuffled,
+answers hidden behind `<details>` - no JavaScript).
 
 ## 8. What failed, and what is not claimed
 

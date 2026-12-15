@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Cardenio - the blind test</title>
+<style>
+:root{--ink:#1b1a17;--paper:#f7f4ec;--faded:#6b6459;--rule:#d9d2c2;--s:#7a2e2e;--f:#2e4a7a;--sf:#5a4a7a}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.6 Georgia,'Iowan Old Style',serif}
+main{max-width:760px;margin:0 auto;padding:64px 24px 96px}
+h1{font-size:44px;line-height:1.05;margin:0 0 8px;letter-spacing:-.01em}
+.sub{color:var(--faded);font-style:italic;margin:0 0 40px}
+.label{display:inline-block;border:1px solid var(--rule);border-radius:999px;padding:2px 10px;font-size:12px;
+  letter-spacing:.08em;text-transform:uppercase;color:var(--faded);font-family:ui-sans-serif,system-ui,sans-serif}
+.note{background:#fffdf6;border:1px solid var(--rule);padding:16px 20px;margin:24px 0;font-size:15px}
+.stats{display:flex;flex-wrap:wrap;gap:28px;border-top:1px solid var(--rule);border-bottom:1px solid var(--rule);
+  padding:20px 0;margin:32px 0}
+.stat b{display:block;font-size:26px;line-height:1.1}
+.stat span{color:var(--faded);font-size:13px;font-family:ui-sans-serif,system-ui,sans-serif}
+figure{margin:40px 0}
+figure svg,figure img{width:100%;height:auto}
+figcaption{color:var(--faded);font-size:14px;margin-top:8px}
+.scene{margin:56px 0 0;padding-top:8px}
+.scene h2{font-size:15px;letter-spacing:.14em;text-transform:uppercase;color:var(--faded);
+  font-family:ui-sans-serif,system-ui,sans-serif;font-weight:600;border-top:1px solid var(--rule);padding-top:20px}
+.hand{font-family:ui-sans-serif,system-ui,sans-serif;font-size:12px;letter-spacing:.06em;padding:2px 8px;border-radius:4px;
+  color:#fff;margin-left:8px;vertical-align:2px}
+.hand.S{background:var(--s)}.hand.F{background:var(--f)}.hand.SF{background:var(--sf)}
+.verse{white-space:pre-wrap}
+.verse p{margin:0}
+.prose{white-space:normal}
+.prose p{margin:0 0 1em}
+.speech{direction:ltr}
+footer{border-top:1px solid var(--rule);margin-top:72px;padding-top:24px;color:var(--faded);font-size:14px}
+a{color:inherit}
+
+details{margin-top:14px;font-size:15px;color:var(--faded)}
+summary{cursor:pointer;font-family:ui-sans-serif,system-ui,sans-serif;font-size:13px;letter-spacing:.06em;text-transform:uppercase}
+details p{margin:10px 0 0;font-size:15px;line-height:1.5}
+a{color:inherit}
+</style></head>
+<body><main>
+<span class="label">Blind test</span>
+<h1>Which one is Shakespeare?</h1>
+<p class="sub">Three excerpts of about 230 words. One is a real scene; one was written by a machine
+holding the whole canon in one request; one by a machine with only a persona prompt.
+No JavaScript: the answers are under each excerpt.</p>
+
+<section class="scene">
+  <h2>X</h2>
+  <div class="verse">Scene 5
+
+[The Sierra Morena. A blasted rock, and a cork tree scored with letters cut into the bark. Two GOATHERDS lie on the rise above, with their staves and their bottles. Enter CARDENIO, his doublet rent, his arms bare, a staff in his hand.]
+
+CARDENIO
+I will not sleep. Sleep is a traitor&#x27;s house,
+and I have lain in it. O Lucinda,
+thou art not false — I will not have it so —
+and yet thou art not mine. Which is the worse,
+to lose thee and believe thee true, or keep
+a doubt? I had thy hand. Hath hand no meaning?
+Doth the plighted palm lie? Then all is lies,
+and men may swear by nothing. Doth the sun
+rise on a broken oath and never burn?
+It doth not. There is a fire somewhere
+that keeps the reckoning. Patience! What is that
+but a slow rage that keeps its hat on? O,
+I have a heart would furnish out a war,
+and nothing to make war on but the wind.
+
+[He cuts at the bark with his knife.]
+
+Here will I write, and let the hill be my
+book, since the world is shut. He that comes by
+shall read me in the wood, and say, &quot;so stood
+the tree, and so the man.&quot; I&#x27;ll make a verse,
+a halting one, for grief that runs will halt.</div>
+  <details><summary>Reveal X</summary>
+    <p><strong>arm C - persona only</strong><br>Written with nothing but a kernel that says what the room is<br>Delta to Shakespeare 1.077, to Fletcher 1.077</p>
+  </details>
+</section>
+<section class="scene">
+  <h2>Y</h2>
+  <div class="verse">ACT III. SCENE V.
+
+[The mountains of Sierra Morena. Enter Cardenio, his doublet unloosed, his hose ungartered, his hair hanging over his face. He carries a knife and a bundle of papers. Two Goatherds follow at a distance.]
+
+CARDENIO.
+These are the trees that know me. This one here
+I have made lean with carving of her name.
+Not Dulcinea. Lucinda. That beech
+bears twenty wounds upon her smooth bark,
+and every wound a letter, and each letter
+cries Lucinda, Lucinda. O you woods,
+you have more faith than women: you will keep
+what I commit to you, when they that owe
+their vow the keeping see it writ in sand,
+and wash it out with tears, or with new loves.
+Give me a knife, a knife. I have within
+a heart would be engraven on the oak,
+that the poor traveller in after-times,
+reading my story, may sit down and weep,
+and say, Here loved a man, and loved so well
+that mountains wore his sorrow, and were glad
+to wear it for his sake. Here loved a man
+so constant, that the very winds that blew
+over his naked misery took pity
+and would not whistle at him. I am not mad.
+I have a reason for it. Reason I have,
+and I will repeat the reason. I was true.
+She had a face. You had a face, Lucinda,</div>
+  <details><summary>Reveal Y</summary>
+    <p><strong>arm A - memory in mind</strong><br>Written with all of Shakespeare, Fletcher, Shelton and Double Falshood in one request<br>Delta to Shakespeare 1.148, to Fletcher 1.171</p>
+  </details>
+</section>
+<section class="scene">
+  <h2>Z</h2>
+  <div class="verse">Scene III. Wales. A mountainous country with a cave.</div>
+  <details><summary>Reveal Z</summary>
+    <p><strong>William Shakespeare</strong><br>A real scene, Cymbeline III.4 (no memory needed - it is the corpus itself)<br>Delta to Shakespeare 1.594, to Fletcher 1.618</p>
+  </details>
+</section>
+<footer>Back to <a href="./">Cardenio</a>. The numbers are Burrows' Delta against the
+Shakespeare and Fletcher centroids, from <code>results/scene-scores-*.csv</code>.
+Lower is closer. Real Shakespeare scenes sit around 0.5-0.9.</footer>
+</main></body></html>

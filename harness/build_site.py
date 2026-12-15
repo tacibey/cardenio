@@ -112,7 +112,8 @@ are its judgement, tested with the same stylometry scholars use on <em>Henry VII
 <div class="stats">{stats}</div>
 {figure_html}
 {scenes}
-<footer>Corpus in one request: Shakespeare, the Beaumont and Fletcher canon, Shelton's 1612
+<footer><p><a href="./blind.html">Blind test: which of these three is Shakespeare?</a></p>
+Corpus in one request: Shakespeare, the Beaumont and Fletcher canon, Shelton's 1612
 <em>Don Quixote</em>, Theobald's <em>Double Falshood</em>. Model: SubQ Savant 1.4.
 </main></body></html>"""
     out = pathlib.Path(a.out)
